@@ -8,15 +8,16 @@ conjugate: function/with  [
     "Print the present indicative conjugation of a Latin conjugation verb"
     verb [string!]
 ][
-    st: copy verb
-    unless ends: select endings take/all skip tail st -3 [
+    st: skip tail verb -3
+    unless ends: endings/:st [
        print [as-red verb "non prima coniugatio verbi!"]
        exit
     ]
-    if empty? st [
+    if head? st [
         print [as-red verb "non satis diu conjugatus!"]
         exit
     ]
+    st: copy/part verb st
     print ["^/Praesens indicativi temporis of:" as-green verb]
     foreach en ends [
         print ajoin ["                                 " st en]
