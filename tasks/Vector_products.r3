@@ -11,7 +11,7 @@ Rebol [
     (a/x * b/x) + (a/y * b/y) + (a/z * b/z)
 ]
 ⨯: make op! cross-product: func[a b][
-    make vec3! [
+    make vec3! reduce [
         (a/y * b/z) - (a/z * b/y)
         (a/z * b/x) - (a/x * b/z)
         (a/x * b/y) - (a/y * b/x)
