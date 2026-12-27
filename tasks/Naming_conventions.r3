@@ -2,6 +2,7 @@ Rebol [
     title: "Rosetta code: Naming conventions"
     file:  %Naming_conventions.r3
     url:   https://rosettacode.org/wiki/Naming_conventions
+    note:  "This script is not supposed to be run - it's just an example"
 ]
 
 ;;-----------------------------------------------------------------------------
@@ -21,6 +22,7 @@ my-function: func [x][x * 2]
 counter: 0
 max-retries: 5
 buffer-size: 1024
+block: []
 
 ;; 3. FUNCTIONS (NATIVE, MEZZANINE, USER-DEFINED)
 ;;    All use the same kebab-case convention — no distinction in naming between
@@ -54,7 +56,7 @@ is-prime?: func [
 ;;     No naming convention signals mutation. Instead, the docstring marks
 ;;     modified arguments with "(modified)".
 
-append: func [
+my-append: func [
     "Appends a value to the tail of a series"
     series [series!]  "(modified)"
     value  [any-type!]
