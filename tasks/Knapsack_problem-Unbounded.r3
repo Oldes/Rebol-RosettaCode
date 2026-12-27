@@ -2,6 +2,7 @@ Rebol [
     title: "Rosetta code: Knapsack problem/Unbounded"
     file:  %Knapsack_problem-Unbounded.r3
     url:   https://rosettacode.org/wiki/Knapsack_problem/Unbounded
+    needs: 3.22.0 ;; Implicitly reduced input blocks for printf
 ]
 
 items: [
@@ -66,7 +67,7 @@ repeat i length? counts [
     sum-value:  sum-value  + val
     sum-weight: sum-weight + w
     sum-volume: sum-volume + v
-    printf [10 7 8 8 8] reduce [item-name item  n  w  v val]
+    printf [10 7 8 8 8] [item-name item  n  w  v val]
 ]
 print "--------------------------------------"
-printf [10 7 8 8 8] reduce ["TOTAL"  sum-count  sum-weight  sum-volume  sum-value]
+printf [10 7 8 8 8] ["TOTAL"  sum-count  sum-weight  sum-volume  sum-value]
