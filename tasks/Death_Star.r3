@@ -145,4 +145,4 @@ death-star: function/with [size [pair!]][
 ]
 
 img: death-star 400x400
-browse save %Death_Star.jpg img
+attempt [browse save %Death_Star.jpg img] ;; Needs Jpeg encoder.
